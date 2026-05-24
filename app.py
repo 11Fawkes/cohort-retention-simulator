@@ -82,12 +82,12 @@ st.sidebar.caption("Adjust parameters to explore different scenarios.")
 
 with st.sidebar.expander("Cohort & Acquisition", expanded=True):
     cohort_size = st.number_input(
-        f"Cohort Size {badge('MODELLED')}",
+        "Cohort Size [MODELLED]",
         min_value=100, max_value=10_000, value=B.COHORT_SIZE["value"], step=100,
         help=B.COHORT_SIZE["source"],
     )
     cac = st.slider(
-        f"CAC per Subscriber (€) — {badge('DISCLOSED/MODELLED')}",
+        "CAC per Subscriber (€) [DISCLOSED/MODELLED]",
         min_value=int(B.CAC["range"][0]),
         max_value=int(B.CAC["range"][1]),
         value=int(B.CAC["value"]),
@@ -96,7 +96,7 @@ with st.sidebar.expander("Cohort & Acquisition", expanded=True):
 
 with st.sidebar.expander("Churn Rates", expanded=True):
     weekly_churn_base = st.slider(
-        f"Weekly Churn, Weeks 1–8 (%) — {badge('ESTIMATED')}",
+        "Weekly Churn, Weeks 1–8 (%) [ESTIMATED]",
         min_value=int(B.WEEKLY_CHURN_BASE["range"][0] * 100),
         max_value=int(B.WEEKLY_CHURN_BASE["range"][1] * 100),
         value=int(B.WEEKLY_CHURN_BASE["value"] * 100),
@@ -104,7 +104,7 @@ with st.sidebar.expander("Churn Rates", expanded=True):
     ) / 100
 
     weekly_churn_stable = st.slider(
-        f"Weekly Churn, Weeks 9+ (%) — {badge('ESTIMATED')}",
+        "Weekly Churn, Weeks 9+ (%) [ESTIMATED]",
         min_value=int(B.WEEKLY_CHURN_STABLE["range"][0] * 100),
         max_value=int(B.WEEKLY_CHURN_STABLE["range"][1] * 100),
         value=int(B.WEEKLY_CHURN_STABLE["value"] * 100),
@@ -112,14 +112,14 @@ with st.sidebar.expander("Churn Rates", expanded=True):
     ) / 100
 
     pause_rate = st.slider(
-        f"Pause Rate (%) — {badge('ESTIMATED')}",
+        "Pause Rate (%) [ESTIMATED]",
         min_value=10, max_value=30,
         value=int(B.PAUSE_RATE["value"] * 100),
         help=B.PAUSE_RATE["source"],
     ) / 100
 
     winback_rate = st.slider(
-        f"Winback Rate (%) — {badge('ESTIMATED')}",
+        "Winback Rate (%) [ESTIMATED]",
         min_value=20, max_value=50,
         value=int(B.WINBACK_RATE["value"] * 100),
         help=B.WINBACK_RATE["source"],
@@ -127,7 +127,7 @@ with st.sidebar.expander("Churn Rates", expanded=True):
 
 with st.sidebar.expander("Revenue & Margin", expanded=True):
     revenue_per_week = st.slider(
-        f"Revenue per Week per Sub (€) — {badge('DISCLOSED')}",
+        "Revenue per Week per Sub (€) [DISCLOSED]",
         min_value=int(B.REVENUE_PER_WEEK["range"][0]),
         max_value=int(B.REVENUE_PER_WEEK["range"][1]),
         value=int(B.REVENUE_PER_WEEK["value"]),
@@ -135,7 +135,7 @@ with st.sidebar.expander("Revenue & Margin", expanded=True):
     )
 
     gross_margin_pct = st.slider(
-        f"Gross Margin (%) — {badge('DISCLOSED')}",
+        "Gross Margin (%) [DISCLOSED]",
         min_value=int(B.GROSS_MARGIN_PCT["range"][0] * 100),
         max_value=int(B.GROSS_MARGIN_PCT["range"][1] * 100),
         value=int(B.GROSS_MARGIN_PCT["value"] * 100),
