@@ -380,7 +380,7 @@ with st.expander("Data Provenance — All Inputs"):
 st.divider()
 st.caption(
     "Dhruv Kumar · Berlin 2026 · "
-    "[GitHub](https://github.com/11fawkes) · "
+    "[GitHub](https://github.com/DhruvvKumar98) · "
     "[LinkedIn](https://linkedin.com/in/dhruv-kumar-a54a2916b) · "
-    "[Portfolio](https://11fawkes.github.io/Portfolio)"
+    "[Portfolio](https://DhruvvKumar98.github.io/Portfolio)"
 )

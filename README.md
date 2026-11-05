@@ -44,4 +44,4 @@ streamlit run app.py
 
 ---
 
-*Dhruv Kumar · Berlin 2026 · [Portfolio](https://11fawkes.github.io/Portfolio)*
+*Dhruv Kumar · Berlin 2026 · [Portfolio](https://DhruvvKumar98.github.io/Portfolio)*
